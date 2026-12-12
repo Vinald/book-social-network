@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: bsn-backend
+  profiles:
+    active: dev
+  servlet:
+    multipart:
+      max-file-size: 50MB
+  server:
+    servlet:
+      context-path: /api/v1
+
+springdoc:
+  default-produces-media-type: application/json
